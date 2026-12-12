@@ -1,0 +1,21 @@
+TASK 3 - VISUALIZATION CHALLENGE
+
+1. CATEGORY-WISE SALES
+Top Category: Electronics
+Revenue: Rs. 1564468.15
+
+2. MONTHLY SALES TREND
+Highest Month: 2026-04
+Highest Revenue: Rs. 521462.90
+Lowest Month: 2026-03
+Lowest Revenue: Rs. 26793.83
+
+3. PAYMENT MODE
+Most Used: Credit Card
+Number of Orders: 23
+
+4. DASHBOARD KPIs
+Total Revenue: Rs. 2538550.57
+Total Orders: 100
+Total Units: 318.0
+Average Order Value: Rs. 25385.51
